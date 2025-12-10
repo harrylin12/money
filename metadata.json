@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Mini Expense Tracker",
+  "description": "A modern, responsive expense tracker using React, Tailwind CSS, and Firebase Firestore.",
+  "requestFramePermissions": []
+}
